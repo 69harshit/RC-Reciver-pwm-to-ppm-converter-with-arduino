@@ -43,6 +43,8 @@ TIPS:
 * If this code causes your expensive toys to crash, or worse, it's your fault for being a bad person, so you should be nicer, as karma's a bitch. 
 * Not my fault.  none of it.   I love you too, now go away.
 
+* also hex file and flash tool is avaiable
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
